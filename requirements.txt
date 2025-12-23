@@ -1,4 +1,3 @@
-pandas
-unidecode
-rapidfuzz
-openpyxl
+python-Levenshtein
+numpy
+pandass
